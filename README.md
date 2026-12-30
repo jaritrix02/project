@@ -1,3 +1,3 @@
 [![Commitment Issues: @jaritrix's graveyard](https://commitmentissues.dev/api/badge?username=jaritrix&v=3&frame=1)](https://commitmentissues.dev/user/jaritrix)
 
-[![commitmentissues](https://img.shields.io/badge/%F0%9F%AA%A6%20declared%20dead-view%20certificate-555?style=for-the-badge&labelColor=cc0000)](https://commitmentissues.dev/?repo=jaritrix02%2FDeployErpNexus)
+[![commitmentissues](https://img.shields.io/badge/%F0%9F%AA%A6%20declared%20dead-view%20certificate-555?style=for-the-badge&labelColor=cc0000)](https://commitmentissues.dev/?repo=jaritrix%2Fwebsite)
